@@ -1,0 +1,3 @@
+gh auth login
+gh config set editor "code --wait"
+code .

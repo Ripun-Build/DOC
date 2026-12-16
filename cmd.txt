@@ -13,7 +13,7 @@ docker run -d -p 8081:5000 --name app1 myapp:v1
 docker run -d -p 8082:5000 --name app2 myapp:v2
 
 
-compose 
+compose (web app and postgree)
 
 docker compose build
 docker compose up -d
