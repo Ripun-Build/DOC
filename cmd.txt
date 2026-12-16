@@ -1,0 +1,2 @@
+docker build -t myapp .
+docket run -d -p 8080:5000 --name mycontainer myapp
