@@ -1,3 +1,5 @@
 gh auth login
 gh config set editor "code --wait"
 code .
+
+gh repo clone Ripun-Build/reponame
