@@ -1,2 +1,17 @@
-docker build -t myapp .
-docket run -d -p 8080:5000 --name mycontainer myapp
+docker build -t myapp .  --image generate
+docket run -d -p 8080:5000 --name mycontainer myapp    --run container
+curl http://localhost:8080
+
+
+build and versioning(tag)
+(same app.y,requirements.txt,dockerfile)
+docker build -t myapp:v1 .
+(change the app.py)
+docker build -t myapp:v2 .
+tag--  docker tag myapp:v2 myapp:latest
+docker run -d -p 8081:5000 --name app1 myapp:v1
+docker run -d -p 8082:5000 --name app2 myapp:v2
+
+
+
+
