@@ -13,5 +13,20 @@ docker run -d -p 8081:5000 --name app1 myapp:v1
 docker run -d -p 8082:5000 --name app2 myapp:v2
 
 
+compose 
 
+docker compose build
+docker compose up -d
+
+
+--auto push on build--
+
+remember workflow(yml in .github/workflows)
+push it on new repo
+gh run list
+
+(for verify build)
+
+chnage something in app.py
+git push  (only push)
 
